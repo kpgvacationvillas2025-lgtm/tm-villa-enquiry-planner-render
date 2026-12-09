@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tm-koh-phangan-villa-planner.onrender.com/sitemap.xml
